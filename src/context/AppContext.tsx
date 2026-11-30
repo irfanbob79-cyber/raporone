@@ -141,21 +141,21 @@ interface AppContextType {
 
 const AppContext = createContext<AppContextType | undefined>(undefined);
 
-const STORAGE_KEY = 'eraporone_data_v4';
+const STORAGE_KEY = 'eraporone_data_v5';
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [schoolProfile, setSchoolProfile] = useState<SchoolProfile>(() => {
-    const saved = localStorage.getItem(`${STORAGE_KEY}_school`);
+    const saved = localStorage.getItem(`${STORAGE_KEY}_school`) || localStorage.getItem('eraporone_data_v4_school');
     return saved ? JSON.parse(saved) : defaultSchoolProfile;
   });
 
   const [jurusan, setJurusan] = useState<Jurusan[]>(() => {
-    const saved = localStorage.getItem(`${STORAGE_KEY}_jurusan`);
+    const saved = localStorage.getItem(`${STORAGE_KEY}_jurusan`) || localStorage.getItem('eraporone_data_v4_jurusan');
     return saved ? JSON.parse(saved) : defaultJurusan;
   });
 
   const [guru, setGuru] = useState<Guru[]>(() => {
-    const saved = localStorage.getItem(`${STORAGE_KEY}_guru`);
+    const saved = localStorage.getItem(`${STORAGE_KEY}_guru`) || localStorage.getItem('eraporone_data_v4_guru');
     if (saved) {
       try {
         const parsed: Guru[] = JSON.parse(saved);
@@ -170,13 +170,25 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   });
 
   const [rombel, setRombel] = useState<Rombel[]>(() => {
-    const saved = localStorage.getItem(`${STORAGE_KEY}_rombel`);
-    return saved ? JSON.parse(saved) : defaultRombel;
+    const saved = localStorage.getItem(`${STORAGE_KEY}_rombel`) || localStorage.getItem('eraporone_data_v4_rombel');
+    if (saved) {
+      try {
+        const parsed: Rombel[] = JSON.parse(saved);
+        if (parsed.length >= 18) return parsed;
+      } catch (e) {}
+    }
+    return defaultRombel;
   });
 
   const [siswa, setSiswa] = useState<Siswa[]>(() => {
-    const saved = localStorage.getItem(`${STORAGE_KEY}_siswa`);
-    return saved ? JSON.parse(saved) : defaultSiswa;
+    const saved = localStorage.getItem(`${STORAGE_KEY}_siswa`) || localStorage.getItem('eraporone_data_v4_siswa');
+    if (saved) {
+      try {
+        const parsed: Siswa[] = JSON.parse(saved);
+        if (parsed.length >= 100) return parsed;
+      } catch (e) {}
+    }
+    return defaultSiswa;
   });
 
   const [mapel, setMapel] = useState<MataPelajaran[]>(() => {
@@ -236,7 +248,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   });
 
   const [userAccounts, setUserAccounts] = useState<UserAccount[]>(() => {
-    const saved = localStorage.getItem(`${STORAGE_KEY}_user_accounts`);
+    const saved = localStorage.getItem(`${STORAGE_KEY}_user_accounts`) || localStorage.getItem('eraporone_data_v4_user_accounts');
     if (saved) {
       try {
         const parsed: UserAccount[] = JSON.parse(saved);
@@ -258,7 +270,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   });
 
   const [currentUser, setCurrentUser] = useState<UserSession | null>(() => {
-    const saved = localStorage.getItem(`${STORAGE_KEY}_user_session`);
+    const saved = localStorage.getItem(`${STORAGE_KEY}_user_session`) || localStorage.getItem('eraporone_data_v4_user_session');
     if (saved) {
       try {
         return JSON.parse(saved);
