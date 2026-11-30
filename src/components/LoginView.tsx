@@ -258,7 +258,7 @@ export const LoginView: React.FC = () => {
               {/* 1. ADMIN */}
               <button
                 onClick={() => loginAsDemo('admin')}
-                className="bg-slate-800/90 hover:bg-slate-700/80 border border-slate-700 hover:border-purple-500/50 p-3 rounded-2xl text-left transition-all group flex flex-col justify-between space-y-2 cursor-pointer shadow-sm hover:shadow-purple-500/10"
+                className="bg-slate-800/90 hover:bg-slate-700/80 border border-slate-700 hover:border-purple-500/50 p-4 rounded-2xl text-left transition-all group flex flex-col justify-between space-y-2.5 cursor-pointer shadow-sm hover:shadow-purple-500/10"
               >
                 <div className="flex items-center justify-between w-full">
                   <span className="px-2 py-0.5 rounded-md bg-purple-500/10 text-purple-400 border border-purple-500/20 text-[10px] font-bold">
@@ -271,7 +271,7 @@ export const LoginView: React.FC = () => {
                     Administrator Sekolah
                   </h4>
                   <p className="text-[11px] text-slate-400 mt-0.5 leading-relaxed">
-                    Akses penuh: Kelola akun & role, data master, semua nilai rombel, dan cetak rapor se-sekolah.
+                    Akses penuh: Kelola akun & role, data master, pembagian mapel/wali kelas, semua nilai rombel, dan cetak rapor se-sekolah.
                   </p>
                 </div>
                 <div className="text-[10px] font-mono bg-slate-900/90 text-purple-300 px-2 py-0.5 rounded border border-purple-500/30 w-fit">
@@ -279,125 +279,31 @@ export const LoginView: React.FC = () => {
                 </div>
               </button>
 
-              {/* 2. KEPALA SEKOLAH */}
-              <button
-                onClick={() => loginAsDemo('user-kepsek')}
-                className="bg-slate-800/90 hover:bg-slate-700/80 border border-slate-700 hover:border-rose-500/50 p-3 rounded-2xl text-left transition-all group flex flex-col justify-between space-y-2 cursor-pointer shadow-sm hover:shadow-rose-500/10"
-              >
-                <div className="flex items-center justify-between w-full">
-                  <span className="px-2 py-0.5 rounded-md bg-rose-500/10 text-rose-400 border border-rose-500/20 text-[10px] font-bold">
-                    {getRoleLabel('user-kepsek', 'Role: Kepala Sekolah')}
-                  </span>
-                  <GraduationCap className="w-4 h-4 text-rose-400 group-hover:scale-110 transition" />
-                </div>
-                <div>
-                  <h4 className="font-bold text-white text-xs group-hover:text-rose-400 transition">
-                    Drs. H. Suwito, M.M.
-                  </h4>
-                  <p className="text-[11px] text-slate-400 mt-0.5 leading-relaxed">
-                    Kepala Sekolah • Monitoring menyeluruh semua kelas, absensi, ekskul, PKL, UKK, & cetak rapor.
-                  </p>
-                </div>
-                <div className="text-[10px] font-mono bg-slate-900/90 text-rose-300 px-2 py-0.5 rounded border border-rose-500/30 w-fit">
-                  User: <strong>kepala</strong> | Pass: <strong>admin123</strong>
-                </div>
-              </button>
-
-              {/* 3. WAKA KURIKULUM */}
-              <button
-                onClick={() => loginAsDemo('user-wakur')}
-                className="bg-slate-800/90 hover:bg-slate-700/80 border border-slate-700 hover:border-indigo-500/50 p-3 rounded-2xl text-left transition-all group flex flex-col justify-between space-y-2 cursor-pointer shadow-sm hover:shadow-indigo-500/10"
-              >
-                <div className="flex items-center justify-between w-full">
-                  <span className="px-2 py-0.5 rounded-md bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 text-[10px] font-bold">
-                    {getRoleLabel('user-wakur', 'Role: Waka Kurikulum')}
-                  </span>
-                  <BookOpen className="w-4 h-4 text-indigo-400 group-hover:scale-110 transition" />
-                </div>
-                <div>
-                  <h4 className="font-bold text-white text-xs group-hover:text-indigo-400 transition">
-                    Endang Wahyuni, S.Pd., M.Pd.
-                  </h4>
-                  <p className="text-[11px] text-slate-400 mt-0.5 leading-relaxed">
-                    Waka Kurikulum • Supervisi akademik, ketercapaian TP, progres guru se-sekolah, & legger nilai.
-                  </p>
-                </div>
-                <div className="text-[10px] font-mono bg-slate-900/90 text-indigo-300 px-2 py-0.5 rounded border border-indigo-500/30 w-fit">
-                  User: <strong>wakur</strong> | Pass: <strong>admin123</strong>
-                </div>
-              </button>
-
-              {/* 4. BAMBANG IRAWAN (Wali Kelas XII TSM & Pembina Otomotif) */}
-              <button
-                onClick={() => loginAsDemo('guru-1')}
-                className="bg-slate-800/90 hover:bg-slate-700/80 border border-slate-700 hover:border-amber-500/50 p-3 rounded-2xl text-left transition-all group flex flex-col justify-between space-y-2 cursor-pointer shadow-sm hover:shadow-amber-500/10"
-              >
-                <div className="flex items-center justify-between w-full">
-                  <span className="px-2 py-0.5 rounded-md bg-amber-500/10 text-amber-400 border border-amber-500/20 text-[10px] font-bold">
-                    {getRoleLabel('guru-1', 'Wali Kelas XII & Pembina')}
-                  </span>
-                  <UserCheck className="w-4 h-4 text-amber-400 group-hover:scale-110 transition" />
-                </div>
-                <div>
-                  <h4 className="font-bold text-white text-xs group-hover:text-amber-400 transition">
-                    Bambang Irawan, S.T., M.Pd.
-                  </h4>
-                  <p className="text-[11px] text-slate-400 mt-0.5 leading-relaxed">
-                    Guru Otomotif • Wali Kelas XII TSM (Cetak Rapor & PKL) • Pembina Klub Otomotif.
-                  </p>
-                </div>
-                <div className="text-[10px] font-mono bg-slate-900/90 text-amber-300 px-2 py-0.5 rounded border border-amber-500/30 w-fit">
-                  User: <strong>197508102005011005</strong> | Pass: <strong>guru123</strong>
-                </div>
-              </button>
-
-              {/* 5. SITI RAHMAWATI (Wali Kelas XI DKV & Pembina DKV) */}
-              <button
-                onClick={() => loginAsDemo('guru-2')}
-                className="bg-slate-800/90 hover:bg-slate-700/80 border border-slate-700 hover:border-blue-500/50 p-3 rounded-2xl text-left transition-all group flex flex-col justify-between space-y-2 cursor-pointer shadow-sm hover:shadow-blue-500/10"
-              >
-                <div className="flex items-center justify-between w-full">
-                  <span className="px-2 py-0.5 rounded-md bg-blue-500/10 text-blue-400 border border-blue-500/20 text-[10px] font-bold">
-                    {getRoleLabel('guru-2', 'Wali Kelas XI & Pembina')}
-                  </span>
-                  <UserCheck className="w-4 h-4 text-blue-400 group-hover:scale-110 transition" />
-                </div>
-                <div>
-                  <h4 className="font-bold text-white text-xs group-hover:text-blue-400 transition">
-                    Siti Rahmawati, S.Kom., M.T.
-                  </h4>
-                  <p className="text-[11px] text-slate-400 mt-0.5 leading-relaxed">
-                    Guru DKV • Wali Kelas XI DKV (Cetak Rapor) • Pembina Desain Kreatif.
-                  </p>
-                </div>
-                <div className="text-[10px] font-mono bg-slate-900/90 text-blue-300 px-2 py-0.5 rounded border border-blue-500/30 w-fit">
-                  User: <strong>198203152010012015</strong> | Pass: <strong>guru123</strong>
-                </div>
-              </button>
-
-              {/* 6. AGUS SETIAWAN (Guru Mapel Murni - Terbatas Mapel Ampuan) */}
-              <button
-                onClick={() => loginAsDemo('guru-4')}
-                className="bg-slate-800/90 hover:bg-slate-700/80 border border-slate-700 hover:border-emerald-500/50 p-3 rounded-2xl text-left transition-all group flex flex-col justify-between space-y-2 cursor-pointer shadow-sm hover:shadow-emerald-500/10"
-              >
+              {/* 2. PANDUAN LOGIN DEWAN GURU */}
+              <div className="bg-slate-800/70 border border-slate-700/80 p-4 rounded-2xl text-left flex flex-col justify-between space-y-2.5">
                 <div className="flex items-center justify-between w-full">
                   <span className="px-2 py-0.5 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-[10px] font-bold">
-                    {getRoleLabel('guru-4', 'Role: Guru Mapel (Hanya Input Mapel)')}
+                    Dewan Guru ({userAccounts.filter(u => u.role !== 'admin').length} Akun Resmi)
                   </span>
-                  <UserCheck className="w-4 h-4 text-emerald-400 group-hover:scale-110 transition" />
+                  <UserCheck className="w-4 h-4 text-emerald-400" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-white text-xs group-hover:text-emerald-400 transition">
-                    Agus Setiawan, Drs., M.Hum.
+                  <h4 className="font-bold text-white text-xs">
+                    Login Akun Resmi PTK / Guru
                   </h4>
                   <p className="text-[11px] text-slate-400 mt-0.5 leading-relaxed">
-                    Guru Bhs Indonesia • Hak akses ketat: Hanya melihat & input nilai mapel ampuan saja.
+                    Bapak/Ibu Guru silakan masuk menggunakan <strong className="text-slate-200">Email</strong> dan <strong className="text-slate-200">Password</strong> masing-masing pada form login di sebelah kiri.
                   </p>
                 </div>
-                <div className="text-[10px] font-mono bg-slate-900/90 text-emerald-300 px-2 py-0.5 rounded border border-emerald-500/30 w-fit">
-                  User: <strong>197904052008011012</strong> | Pass: <strong>guru123</strong>
-                </div>
-              </button>
+                <button
+                  type="button"
+                  onClick={() => setIsAccountModalOpen(true)}
+                  className="text-[11px] font-bold text-emerald-300 hover:text-emerald-200 bg-emerald-950/60 hover:bg-emerald-900/60 px-3 py-1.5 rounded-lg border border-emerald-500/30 w-fit flex items-center gap-1.5 transition"
+                >
+                  <Key className="w-3.5 h-3.5" />
+                  <span>Cari Email & Password Guru</span>
+                </button>
+              </div>
             </div>
           </div>
         </div>
