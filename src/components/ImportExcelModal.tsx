@@ -4,6 +4,7 @@ import {
   downloadTemplateSiswa,
   downloadTemplateGuru,
   parseExcelSiswa,
+  parseCsvTextSiswa,
   parseExcelGuru,
   ValidationIssue
 } from '../utils/excel';
@@ -16,7 +17,9 @@ import {
   AlertTriangle,
   CheckCircle2,
   Users,
-  GraduationCap
+  GraduationCap,
+  ClipboardPaste,
+  FileText
 } from 'lucide-react';
 
 interface ImportExcelModalProps {
@@ -28,6 +31,8 @@ export const ImportExcelModal: React.FC<ImportExcelModalProps> = ({ isOpen, onCl
   const { rombel, importSiswaList, importGuruList } = useApp();
 
   const [activeTab, setActiveTab] = useState<'siswa' | 'guru'>('siswa');
+  const [inputMode, setInputMode] = useState<'file' | 'paste'>('file');
+  const [pastedText, setPastedText] = useState('');
   const [isProcessing, setIsProcessing] = useState(false);
   const [issues, setIssues] = useState<ValidationIssue[]>([]);
   const [previewSiswa, setPreviewSiswa] = useState<Omit<Siswa, 'id'>[]>([]);
@@ -63,12 +68,40 @@ export const ImportExcelModal: React.FC<ImportExcelModalProps> = ({ isOpen, onCl
     }
   };
 
+  const handleProcessPastedText = () => {
+    if (!pastedText.trim()) return;
+
+    setIsProcessing(true);
+    setSuccessMessage('');
+    setIssues([]);
+
+    try {
+      if (activeTab === 'siswa') {
+        const result = parseCsvTextSiswa(pastedText, rombel);
+        setPreviewSiswa(result.data);
+        setIssues(result.issues);
+        if (result.data.length === 0) {
+          setIssues([
+            { row: 0, field: 'Teks', message: 'Tidak ditemukan data siswa valid dari teks yang ditempel.', severity: 'error' }
+          ]);
+        }
+      }
+    } catch (err: any) {
+      setIssues([
+        { row: 0, field: 'Teks', message: 'Gagal memproses teks: ' + (err?.message || 'Format tidak valid'), severity: 'error' }
+      ]);
+    } finally {
+      setIsProcessing(false);
+    }
+  };
+
   const handleCommit = () => {
     if (activeTab === 'siswa') {
       if (previewSiswa.length === 0) return;
       importSiswaList(previewSiswa);
       setSuccessMessage(`Berhasil menambahkan ${previewSiswa.length} data siswa baru!`);
       setPreviewSiswa([]);
+      setPastedText('');
     } else {
       if (previewGuru.length === 0) return;
       importGuruList(previewGuru);
@@ -82,6 +115,7 @@ export const ImportExcelModal: React.FC<ImportExcelModalProps> = ({ isOpen, onCl
     setPreviewGuru([]);
     setIssues([]);
     setSuccessMessage('');
+    setPastedText('');
   };
 
   return (
@@ -141,7 +175,9 @@ export const ImportExcelModal: React.FC<ImportExcelModalProps> = ({ isOpen, onCl
                 Langkah 1: Unduh Format Template
               </h4>
               <p className="text-xs text-blue-700 mt-0.5">
-                Gunakan format Excel standar eRaporOne agar data terbaca rapi dan tanpa gagal validasi.
+                {activeTab === 'siswa'
+                  ? 'Format template siswa kini telah disesuaikan 100% dengan ekspor Dapodik / SIMST SMKN 1 Labuhan Maringgai.'
+                  : 'Gunakan format Excel standar eRaporOne agar data terbaca rapi dan tanpa gagal validasi.'}
               </p>
             </div>
             <button
@@ -149,28 +185,97 @@ export const ImportExcelModal: React.FC<ImportExcelModalProps> = ({ isOpen, onCl
               className="flex items-center gap-2 px-3.5 py-2 bg-white text-blue-700 border border-blue-200 hover:bg-blue-100/50 rounded-lg text-xs font-bold shadow-sm transition active:scale-95 whitespace-nowrap"
             >
               <Download className="w-4 h-4" />
-              Unduh Template ({activeTab === 'siswa' ? 'Siswa' : 'Guru'})
+              Unduh Template ({activeTab === 'siswa' ? 'Siswa SIMST/Dapodik' : 'Guru'})
             </button>
           </div>
 
-          {/* Step 2: Upload Area */}
+          {/* Step 2: Upload or Paste Area */}
           <div>
-            <h4 className="text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
-              Langkah 2: Unggah File Excel (.xlsx / .xls)
-            </h4>
-            <label className="border-2 border-dashed border-slate-300 hover:border-blue-500 rounded-2xl p-6 flex flex-col items-center justify-center cursor-pointer bg-slate-50 hover:bg-blue-50/20 transition group">
-              <Upload className="w-8 h-8 text-slate-400 group-hover:text-blue-600 mb-2 transition" />
-              <span className="text-sm font-semibold text-slate-700 group-hover:text-blue-700">
-                Klik atau Tarik Berkas Excel ke Sini
-              </span>
-              <span className="text-xs text-slate-400 mt-1">Mendukung file .xlsx dan .xls</span>
-              <input
-                type="file"
-                accept=".xlsx, .xls"
-                onChange={handleFileUpload}
-                className="hidden"
-              />
-            </label>
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+              <h4 className="text-xs font-bold text-slate-700 uppercase tracking-wider">
+                Langkah 2: Pilih Metode Input Data
+              </h4>
+              <div className="flex items-center gap-1.5 p-1 bg-slate-100 rounded-xl">
+                <button
+                  type="button"
+                  onClick={() => setInputMode('file')}
+                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition ${
+                    inputMode === 'file'
+                      ? 'bg-white text-blue-600 shadow-sm'
+                      : 'text-slate-500 hover:text-slate-700'
+                  }`}
+                >
+                  <Upload className="w-3.5 h-3.5" />
+                  <span>Unggah Berkas</span>
+                </button>
+                {activeTab === 'siswa' && (
+                  <button
+                    type="button"
+                    onClick={() => setInputMode('paste')}
+                    className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition ${
+                      inputMode === 'paste'
+                        ? 'bg-white text-blue-600 shadow-sm'
+                        : 'text-slate-500 hover:text-slate-700'
+                    }`}
+                  >
+                    <ClipboardPaste className="w-3.5 h-3.5" />
+                    <span>Tempel Teks (Paste)</span>
+                  </button>
+                )}
+              </div>
+            </div>
+
+            {inputMode === 'file' ? (
+              <label className="border-2 border-dashed border-slate-300 hover:border-blue-500 rounded-2xl p-6 flex flex-col items-center justify-center cursor-pointer bg-slate-50 hover:bg-blue-50/20 transition group">
+                <Upload className="w-8 h-8 text-slate-400 group-hover:text-blue-600 mb-2 transition" />
+                <span className="text-sm font-semibold text-slate-700 group-hover:text-blue-700">
+                  Klik atau Tarik Berkas Excel ke Sini
+                </span>
+                <span className="text-xs text-slate-400 mt-1">Mendukung file .xlsx dan .xls (Dapodik / SIMST)</span>
+                <input
+                  type="file"
+                  accept=".xlsx, .xls"
+                  onChange={handleFileUpload}
+                  className="hidden"
+                />
+              </label>
+            ) : (
+              <div className="space-y-2">
+                <div className="relative">
+                  <textarea
+                    rows={6}
+                    value={pastedText}
+                    onChange={(e) => setPastedText(e.target.value)}
+                    placeholder="Tempelkan baris data siswa yang disalin langsung dari Excel atau CSV Dapodik di sini...&#10;Contoh kolom: ID SIMST, NIS, NIPD, NISN, NIK, No. KK, Nama Lengkap, Tempat Lahir, Tanggal Lahir, Agama, Jenis Kelamin, Kelas..."
+                    className="w-full text-xs font-mono p-3.5 bg-slate-50 border border-slate-200 rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 transition resize-y"
+                  />
+                  {pastedText && (
+                    <button
+                      type="button"
+                      onClick={() => setPastedText('')}
+                      className="absolute top-2 right-2 px-2 py-1 bg-slate-200/80 hover:bg-slate-300 text-slate-600 rounded text-[11px] font-semibold transition"
+                    >
+                      Bersihkan
+                    </button>
+                  )}
+                </div>
+                <div className="flex items-center justify-between">
+                  <span className="text-[11px] text-slate-400 flex items-center gap-1">
+                    <FileText className="w-3.5 h-3.5" />
+                    Sistem mendeteksi header & kelas otomatis secara cerdas.
+                  </span>
+                  <button
+                    type="button"
+                    disabled={!pastedText.trim() || isProcessing}
+                    onClick={handleProcessPastedText}
+                    className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 disabled:opacity-50 disabled:pointer-events-none text-white rounded-xl text-xs font-bold shadow-sm transition active:scale-95"
+                  >
+                    <CheckCircle2 className="w-3.5 h-3.5" />
+                    <span>Pratinjau Data Tempelan</span>
+                  </button>
+                </div>
+              </div>
+            )}
           </div>
 
           {/* Loading State */}
@@ -221,20 +326,29 @@ export const ImportExcelModal: React.FC<ImportExcelModalProps> = ({ isOpen, onCl
                       <th className="p-2 border-b">NISN</th>
                       <th className="p-2 border-b">Nama Lengkap</th>
                       <th className="p-2 border-b">L/P</th>
+                      <th className="p-2 border-b">Kelas Terdeteksi</th>
                       <th className="p-2 border-b">Agama</th>
                       <th className="p-2 border-b">Alamat</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 bg-white">
-                    {previewSiswa.map((s, idx) => (
-                      <tr key={idx} className="hover:bg-slate-50">
-                        <td className="p-2 font-mono text-slate-600">{s.nisn}</td>
-                        <td className="p-2 font-semibold text-slate-800">{s.nama}</td>
-                        <td className="p-2">{s.jenisKelamin}</td>
-                        <td className="p-2">{s.agama}</td>
-                        <td className="p-2 text-slate-500 truncate max-w-xs">{s.alamat}</td>
-                      </tr>
-                    ))}
+                    {previewSiswa.map((s, idx) => {
+                      const rombelObj = rombel.find(r => r.id === s.rombelId);
+                      return (
+                        <tr key={idx} className="hover:bg-slate-50">
+                          <td className="p-2 font-mono text-slate-600">{s.nisn}</td>
+                          <td className="p-2 font-semibold text-slate-800">{s.nama}</td>
+                          <td className="p-2">{s.jenisKelamin}</td>
+                          <td className="p-2">
+                            <span className="px-2 py-0.5 rounded-md bg-blue-50 text-blue-700 font-semibold text-[11px] border border-blue-200/60 whitespace-nowrap">
+                              {rombelObj?.nama || s.rombelId || '-'}
+                            </span>
+                          </td>
+                          <td className="p-2">{s.agama}</td>
+                          <td className="p-2 text-slate-500 truncate max-w-xs">{s.alamat}</td>
+                        </tr>
+                      );
+                    })}
                   </tbody>
                 </table>
               </div>
