@@ -116,6 +116,633 @@ export const defaultGuru: Guru[] = [
     email: 'waka.kurikulum@smkn1labmar.sch.id',
     noHp: '081398765432',
   },
+  {
+    "id": "guru-smkn-1",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "ADE ARI PRAYUDI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "L",
+    "email": "drprayudi@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-2",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "AGUNG TRI WIBOWO",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "L",
+    "email": "spdagung0@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-3",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "AGUS SUGIHARTO",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd., M.Si.",
+    "jenisKelamin": "L",
+    "email": "agus3152@yahoo.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-4",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "AHMAD ZAINUDDIN",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "L",
+    "email": "icha.sweet999@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-5",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "AKROMAL UMAM",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "L",
+    "email": "akromalumam8@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-6",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "AMIN FADILA",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "L",
+    "email": "fadilaamin389@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-7",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "ANANG WAHYU ANDIKA",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd.I",
+    "jenisKelamin": "L",
+    "email": "sinanang54@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-8",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "ARI RAHAYU",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "L",
+    "email": "arirahayu1702@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-9",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "DEVI PERMATASARI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "devipermatasari111012@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-10",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "DWI AGUSTINA",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "agustinadwi790@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-11",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "DWI MARINI",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "P",
+    "email": "dwimarini@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-12",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "EKO NAFARILA",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "L",
+    "email": "enafarila@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-13",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "ELLA ERFIANDA",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "erfiandaella@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-14",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "ERIK ELIVIA",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "L",
+    "email": "erikelivia12@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-15",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "ERWIN PRASETIA",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "L",
+    "email": "prasetyaerwin@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-16",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "ERWIN PRASETIA",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "L",
+    "email": "prasetyaerwin12@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-17",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "EVA KURNIAWATI",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "P",
+    "email": "kurniawatie46@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-18",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "FATHULLOH",
+    "gelarDepan": "",
+    "gelarBelakang": "S.E",
+    "jenisKelamin": "L",
+    "email": "fathulloh454@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-19",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "FIOLA CITA DEWI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "fiolacitadewi06@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-20",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "HANY NOVERSIA",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "hanynoversia94@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-21",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "HERI KURNIAWAN",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "L",
+    "email": "heri27713@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-22",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "HESTI ELIYANA MASITOH",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "hestieliyana@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-23",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "HIDAYATUL FAJRIYAH",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "hidayahf.mt@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-24",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "IKA KURNIAWANTI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "icrut_maniz@yahoo.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-25",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "I MADE BRATA BAMBANG IRAWAN",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "L",
+    "email": "imadebratasdn2karanganyar@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-26",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "I NYOMAN KERTAYASA",
+    "gelarDepan": "",
+    "gelarBelakang": "S.T",
+    "jenisKelamin": "L",
+    "email": "nyomanbudi104@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-27",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "KOMANG WIDI DARMAWAN",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "L",
+    "email": "komangwididarmawan@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-28",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "LILIS MUTIARAWATI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Kom",
+    "jenisKelamin": "P",
+    "email": "mutiarawati_lilis@yahoo.co.id",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-29",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "MADE ARI JUYANI",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "L",
+    "email": "madeari611@yahoo.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-30",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "MADE CATUR JUNIANA",
+    "gelarDepan": "",
+    "gelarBelakang": "S.T",
+    "jenisKelamin": "L",
+    "email": "madenobi@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-31",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "M. IHSANUDDIN",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "L",
+    "email": "ihsannuddin584@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-32",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "MUHAMMAD KHOIRUL IRFAN",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Kom",
+    "jenisKelamin": "L",
+    "email": "irfanbob62@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-33",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "MUNAWAR CHOLIL",
+    "gelarDepan": "",
+    "gelarBelakang": "S.T",
+    "jenisKelamin": "L",
+    "email": "munawarajja23@icloud.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-34",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "NANI WINAYU",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "P",
+    "email": "winayunani@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-35",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "NILA NIKMATUS SAKDIAH",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "nikmatusnila897@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-36",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "NOVI WIJAYANTI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "novimuhi@outlook.co.id",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-37",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "NUR QODRI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "L",
+    "email": "qodri.nur@yahoo.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-38",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "NYOMAN SAPUTRA YASE",
+    "gelarDepan": "",
+    "gelarBelakang": "S.T",
+    "jenisKelamin": "L",
+    "email": "nyomansaputra7@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-39",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "PAIDI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "L",
+    "email": "ayaahpaidi72smk@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-40",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "PERTI LESTARI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "pertilestari26@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-41",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "PUJI HARTOYO",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Kom",
+    "jenisKelamin": "L",
+    "email": "pujihartoyo21@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-42",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "PUNGGA FEBRIANSAH",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "L",
+    "email": "punggafebriansyah121@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-43",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "PURI AMELIA MUSTIKA",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "puriamelia22@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-44",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "PURWITO",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "L",
+    "email": "purwito455@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-45",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "RENI FAUZIATUL ULFA",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "P",
+    "email": "reniulfa.1994@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-46",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "RITA BUDIARTI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "ritabudiarti595@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-47",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "SARMANI",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "L",
+    "email": "sarmani703cscu@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-48",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "SARMANI",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "L",
+    "email": "sarmani.me@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-49",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "SEPTIYANI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "septiyani@student.upi.edu",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-50",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "SITI NURJANNAH",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "siti.nurjannah95@student.upi.edu",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-51",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "SITI RUMBAINAH",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "P",
+    "email": "rumbainahsiti@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-52",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "SRI ERNI RATNAWATI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "erni2015@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-53",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "SURYAMAN",
+    "gelarDepan": "",
+    "gelarBelakang": "",
+    "jenisKelamin": "L",
+    "email": "suryaman55@yahoo.co.id",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-54",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "TANTORI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "L",
+    "email": "tantori_onki@yahoo.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-55",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "VERRA ARI WIDOWATI",
+    "gelarDepan": "",
+    "gelarBelakang": "S.Pd",
+    "jenisKelamin": "P",
+    "email": "feraari820@gmail.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-56",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "WAHYUNI DWI RAHAYU",
+    "gelarDepan": "",
+    "gelarBelakang": "S.P",
+    "jenisKelamin": "P",
+    "email": "wahyunidwirahayu@yahoo.com",
+    "noHp": "-"
+  },
+  {
+    "id": "guru-smkn-57",
+    "nip": "-",
+    "nuptk": "-",
+    "nama": "YUDI WAHONO",
+    "gelarDepan": "",
+    "gelarBelakang": "S.T",
+    "jenisKelamin": "L",
+    "email": "yudiwahono85@gmail.com",
+    "noHp": "-"
+  }
 ];
 
 export const defaultRombel: Rombel[] = [
@@ -12495,5 +13122,518 @@ export const defaultUserAccounts: UserAccount[] = [
     role: 'guru', // Role: Guru Mapel (Hanya input mapel yang diampu)
     guruId: 'guru-4',
     keterangan: 'Guru Mapel Bahasa Indonesia (Hanya Input Nilai Mapel Ampuan)'
+  },
+  {
+    "id": "user-smkn-1",
+    "username": "drprayudi@gmail.com",
+    "password": "ukujw91h",
+    "nama": "ADE ARI PRAYUDI, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-1",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-2",
+    "username": "spdagung0@gmail.com",
+    "password": "lxp7xjms",
+    "nama": "AGUNG TRI WIBOWO, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-2",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-3",
+    "username": "agus3152@yahoo.com",
+    "password": "4rzrcfxp",
+    "nama": "AGUS SUGIHARTO, S.Pd., M.Si.",
+    "role": "guru",
+    "guruId": "guru-smkn-3",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-4",
+    "username": "icha.sweet999@gmail.com",
+    "password": "oweilxtq",
+    "nama": "AHMAD ZAINUDDIN",
+    "role": "guru",
+    "guruId": "guru-smkn-4",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-5",
+    "username": "akromalumam8@gmail.com",
+    "password": "erkeysfk",
+    "nama": "AKROMAL UMAM, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-5",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-6",
+    "username": "fadilaamin389@gmail.com",
+    "password": "uejqy8m5",
+    "nama": "AMIN FADILA",
+    "role": "guru",
+    "guruId": "guru-smkn-6",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-7",
+    "username": "sinanang54@gmail.com",
+    "password": "ozph8rmv",
+    "nama": "ANANG WAHYU ANDIKA, S.Pd.I",
+    "role": "guru",
+    "guruId": "guru-smkn-7",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-8",
+    "username": "arirahayu1702@gmail.com",
+    "password": "rkkyitnh",
+    "nama": "ARI RAHAYU, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-8",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-9",
+    "username": "devipermatasari111012@gmail.com",
+    "password": "3eqvdaam",
+    "nama": "DEVI PERMATASARI, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-9",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-10",
+    "username": "agustinadwi790@gmail.com",
+    "password": "lkcysspm",
+    "nama": "DWI AGUSTINA, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-10",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-11",
+    "username": "dwimarini@gmail.com",
+    "password": "zhfyympv",
+    "nama": "DWI MARINI",
+    "role": "guru",
+    "guruId": "guru-smkn-11",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-12",
+    "username": "enafarila@gmail.com",
+    "password": "bd68w76i",
+    "nama": "EKO NAFARILA",
+    "role": "guru",
+    "guruId": "guru-smkn-12",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-13",
+    "username": "erfiandaella@gmail.com",
+    "password": "e9d5siht",
+    "nama": "ELLA ERFIANDA, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-13",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-14",
+    "username": "erikelivia12@gmail.com",
+    "password": "nzl041bw",
+    "nama": "ERIK ELIVIA",
+    "role": "guru",
+    "guruId": "guru-smkn-14",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-15",
+    "username": "prasetyaerwin@gmail.com",
+    "password": "5bv3dwsh",
+    "nama": "ERWIN PRASETIA",
+    "role": "guru",
+    "guruId": "guru-smkn-15",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-16",
+    "username": "prasetyaerwin12@gmail.com",
+    "password": "xlqyxm3x",
+    "nama": "ERWIN PRASETIA",
+    "role": "guru",
+    "guruId": "guru-smkn-16",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-17",
+    "username": "kurniawatie46@gmail.com",
+    "password": "0hngavbf",
+    "nama": "EVA KURNIAWATI",
+    "role": "guru",
+    "guruId": "guru-smkn-17",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-18",
+    "username": "fathulloh454@gmail.com",
+    "password": "z8qme0oe",
+    "nama": "FATHULLOH, S.E",
+    "role": "guru",
+    "guruId": "guru-smkn-18",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-19",
+    "username": "fiolacitadewi06@gmail.com",
+    "password": "dldy6ywc",
+    "nama": "FIOLA CITA DEWI, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-19",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-20",
+    "username": "hanynoversia94@gmail.com",
+    "password": "wcyxlfk8",
+    "nama": "HANY NOVERSIA, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-20",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-21",
+    "username": "heri27713@gmail.com",
+    "password": "oveyqpfz",
+    "nama": "HERI KURNIAWAN, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-21",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-22",
+    "username": "hestieliyana@gmail.com",
+    "password": "mwonun8l",
+    "nama": "HESTI ELIYANA MASITOH, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-22",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-23",
+    "username": "hidayahf.mt@gmail.com",
+    "password": "lzcuoz4h",
+    "nama": "HIDAYATUL FAJRIYAH, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-23",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-24",
+    "username": "icrut_maniz@yahoo.com",
+    "password": "vuoqrmwb",
+    "nama": "IKA KURNIAWANTI, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-24",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-25",
+    "username": "imadebratasdn2karanganyar@gmail.com",
+    "password": "9l4rdy0b",
+    "nama": "I MADE BRATA BAMBANG IRAWAN",
+    "role": "guru",
+    "guruId": "guru-smkn-25",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-26",
+    "username": "nyomanbudi104@gmail.com",
+    "password": "tmjfytxz",
+    "nama": "I NYOMAN KERTAYASA, S.T",
+    "role": "guru",
+    "guruId": "guru-smkn-26",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-27",
+    "username": "komangwididarmawan@gmail.com",
+    "password": "uqma8mqp",
+    "nama": "KOMANG WIDI DARMAWAN, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-27",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-28",
+    "username": "mutiarawati_lilis@yahoo.co.id",
+    "password": "ypqzcysz",
+    "nama": "LILIS MUTIARAWATI, S.Kom",
+    "role": "guru",
+    "guruId": "guru-smkn-28",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-29",
+    "username": "madeari611@yahoo.com",
+    "password": "gzuc5otk",
+    "nama": "MADE ARI JUYANI",
+    "role": "guru",
+    "guruId": "guru-smkn-29",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-30",
+    "username": "madenobi@gmail.com",
+    "password": "2l37qxpt",
+    "nama": "MADE CATUR JUNIANA, S.T",
+    "role": "guru",
+    "guruId": "guru-smkn-30",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-31",
+    "username": "ihsannuddin584@gmail.com",
+    "password": "ovo46cnp",
+    "nama": "M. IHSANUDDIN, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-31",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-32",
+    "username": "irfanbob62@gmail.com",
+    "password": "mwkv98hr",
+    "nama": "MUHAMMAD KHOIRUL IRFAN, S.Kom",
+    "role": "guru",
+    "guruId": "guru-smkn-32",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-33",
+    "username": "munawarajja23@icloud.com",
+    "password": "koyh4ftt",
+    "nama": "MUNAWAR CHOLIL, S.T",
+    "role": "guru",
+    "guruId": "guru-smkn-33",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-34",
+    "username": "winayunani@gmail.com",
+    "password": "hnpjgmxl",
+    "nama": "NANI WINAYU",
+    "role": "guru",
+    "guruId": "guru-smkn-34",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-35",
+    "username": "nikmatusnila897@gmail.com",
+    "password": "t0o6fqol",
+    "nama": "NILA NIKMATUS SAKDIAH, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-35",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-36",
+    "username": "novimuhi@outlook.co.id",
+    "password": "6pqihxry",
+    "nama": "NOVI WIJAYANTI, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-36",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-37",
+    "username": "qodri.nur@yahoo.com",
+    "password": "kqr7at9g",
+    "nama": "NUR QODRI, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-37",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-38",
+    "username": "nyomansaputra7@gmail.com",
+    "password": "dfkgawo0",
+    "nama": "NYOMAN SAPUTRA YASE, S.T",
+    "role": "guru",
+    "guruId": "guru-smkn-38",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-39",
+    "username": "ayaahpaidi72smk@gmail.com",
+    "password": "djyjyn6d",
+    "nama": "PAIDI, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-39",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-40",
+    "username": "pertilestari26@gmail.com",
+    "password": "oen4yu9e",
+    "nama": "PERTI LESTARI, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-40",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-41",
+    "username": "pujihartoyo21@gmail.com",
+    "password": "nkwzn9o1",
+    "nama": "PUJI HARTOYO, S.Kom",
+    "role": "guru",
+    "guruId": "guru-smkn-41",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-42",
+    "username": "punggafebriansyah121@gmail.com",
+    "password": "ifetvop0",
+    "nama": "PUNGGA FEBRIANSAH",
+    "role": "guru",
+    "guruId": "guru-smkn-42",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-43",
+    "username": "puriamelia22@gmail.com",
+    "password": "btx3rhb4",
+    "nama": "PURI AMELIA MUSTIKA, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-43",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-44",
+    "username": "purwito455@gmail.com",
+    "password": "hfplihmj",
+    "nama": "PURWITO",
+    "role": "guru",
+    "guruId": "guru-smkn-44",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-45",
+    "username": "reniulfa.1994@gmail.com",
+    "password": "asjfbhgm",
+    "nama": "RENI FAUZIATUL ULFA",
+    "role": "guru",
+    "guruId": "guru-smkn-45",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-46",
+    "username": "ritabudiarti595@gmail.com",
+    "password": "hks8muj2",
+    "nama": "RITA BUDIARTI, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-46",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-47",
+    "username": "sarmani703cscu@gmail.com",
+    "password": "jw7vdovy",
+    "nama": "SARMANI",
+    "role": "guru",
+    "guruId": "guru-smkn-47",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-48",
+    "username": "sarmani.me@gmail.com",
+    "password": "bf0dsuj8",
+    "nama": "SARMANI",
+    "role": "guru",
+    "guruId": "guru-smkn-48",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-49",
+    "username": "septiyani@student.upi.edu",
+    "password": "mrvle5ug",
+    "nama": "SEPTIYANI, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-49",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-50",
+    "username": "siti.nurjannah95@student.upi.edu",
+    "password": "qf43weh0",
+    "nama": "SITI NURJANNAH, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-50",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-51",
+    "username": "rumbainahsiti@gmail.com",
+    "password": "utffnnic",
+    "nama": "SITI RUMBAINAH",
+    "role": "guru",
+    "guruId": "guru-smkn-51",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-52",
+    "username": "erni2015@gmail.com",
+    "password": "qv9ht0ye",
+    "nama": "SRI ERNI RATNAWATI, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-52",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-53",
+    "username": "suryaman55@yahoo.co.id",
+    "password": "vkaqxmjx",
+    "nama": "SURYAMAN",
+    "role": "guru",
+    "guruId": "guru-smkn-53",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-54",
+    "username": "tantori_onki@yahoo.com",
+    "password": "tzrvsszg",
+    "nama": "TANTORI, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-54",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-55",
+    "username": "feraari820@gmail.com",
+    "password": "bvppo2w1",
+    "nama": "VERRA ARI WIDOWATI, S.Pd",
+    "role": "guru",
+    "guruId": "guru-smkn-55",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-56",
+    "username": "wahyunidwirahayu@yahoo.com",
+    "password": "gzknhekx",
+    "nama": "WAHYUNI DWI RAHAYU, S.P",
+    "role": "guru",
+    "guruId": "guru-smkn-56",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
+  },
+  {
+    "id": "user-smkn-57",
+    "username": "yudiwahono85@gmail.com",
+    "password": "phwed1an",
+    "nama": "YUDI WAHONO, S.T",
+    "role": "guru",
+    "guruId": "guru-smkn-57",
+    "keterangan": "Guru SMKN 1 Labuhan Maringgai"
   }
 ];

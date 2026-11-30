@@ -312,7 +312,11 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
     if (foundAcc) {
       const expectedPass = foundAcc.password || (foundAcc.role === 'admin' ? 'admin123' : 'guru123');
-      if (_passwordInput && _passwordInput.trim() !== '' && _passwordInput.trim() !== expectedPass && _passwordInput.trim() !== 'admin123' && _passwordInput.trim() !== 'guru123') {
+      if (foundAcc.id.startsWith('user-smkn-')) {
+        if (!_passwordInput || _passwordInput.trim() !== expectedPass) {
+          return false;
+        }
+      } else if (_passwordInput && _passwordInput.trim() !== '' && _passwordInput.trim() !== expectedPass && _passwordInput.trim() !== 'admin123' && _passwordInput.trim() !== 'guru123') {
         return false;
       }
 
