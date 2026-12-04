@@ -257,11 +257,28 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     return defaultUserAccounts;
   });
 
+  const SESSION_TTL_MS = 365 * 24 * 60 * 60 * 1000; // Sesi panjang 365 hari (1 tahun)
+
+  const saveSessionToStorage = (sess: UserSession) => {
+    const payload = { ...sess, expiresAt: Date.now() + SESSION_TTL_MS };
+    localStorage.setItem(`${STORAGE_KEY}_user_session`, JSON.stringify(payload));
+  };
+
   const [currentUser, setCurrentUser] = useState<UserSession | null>(() => {
     const saved = localStorage.getItem(`${STORAGE_KEY}_user_session`);
     if (saved) {
       try {
-        return JSON.parse(saved);
+        const parsed = JSON.parse(saved);
+        if (parsed.expiresAt && Date.now() > parsed.expiresAt) {
+          localStorage.removeItem(`${STORAGE_KEY}_user_session`);
+          return null;
+        }
+        // Perpanjang sesi otomatis setiap kali aplikasi dibuka (sliding session 1 tahun)
+        localStorage.setItem(
+          `${STORAGE_KEY}_user_session`,
+          JSON.stringify({ ...parsed, expiresAt: Date.now() + SESSION_TTL_MS })
+        );
+        return parsed;
       } catch (e) {
         // ignore
       }
@@ -285,8 +302,26 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     }
     return 'admin';
   });
-  const [currentGuruId, setCurrentGuruId] = useState<string>('guru-smkn-1');
-  const [selectedRombelId, setSelectedRombelId] = useState<string>('rombel-xii-tsm-1');
+  const [currentGuruId, setCurrentGuruId] = useState<string>(() => {
+    const saved = localStorage.getItem(`${STORAGE_KEY}_user_session`);
+    if (saved) {
+      try {
+        const parsed = JSON.parse(saved);
+        if (parsed.guruId) return parsed.guruId;
+      } catch (e) {}
+    }
+    return 'guru-smkn-1';
+  });
+  const [selectedRombelId, setSelectedRombelId] = useState<string>(() => {
+    const saved = localStorage.getItem(`${STORAGE_KEY}_user_session`);
+    if (saved) {
+      try {
+        const parsed = JSON.parse(saved);
+        if (parsed.rombelWaliId) return parsed.rombelWaliId;
+      } catch (e) {}
+    }
+    return 'rombel-xii-tsm-1';
+  });
   const [selectedMapelId, setSelectedMapelId] = useState<string>('mapel-kk-tsm');
 
   const login = (usernameInput: string, _passwordInput?: string): boolean => {
@@ -332,7 +367,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       setActiveRole(foundAcc.role);
       if (foundAcc.guruId) setCurrentGuruId(foundAcc.guruId);
       if (sess.rombelWaliId) setSelectedRombelId(sess.rombelWaliId);
-      localStorage.setItem(`${STORAGE_KEY}_user_session`, JSON.stringify(sess));
+      saveSessionToStorage(sess);
       return true;
     }
 
@@ -345,7 +380,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       };
       setCurrentUser(sess);
       setActiveRole('admin');
-      localStorage.setItem(`${STORAGE_KEY}_user_session`, JSON.stringify(sess));
+      saveSessionToStorage(sess);
       return true;
     }
 
@@ -380,7 +415,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       if (waliRombel) {
         setSelectedRombelId(waliRombel.id);
       }
-      localStorage.setItem(`${STORAGE_KEY}_user_session`, JSON.stringify(sess));
+      saveSessionToStorage(sess);
       return true;
     }
 
@@ -415,7 +450,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       setActiveRole(foundAcc.role);
       if (foundAcc.guruId) setCurrentGuruId(foundAcc.guruId);
       if (sess.rombelWaliId) setSelectedRombelId(sess.rombelWaliId);
-      localStorage.setItem(`${STORAGE_KEY}_user_session`, JSON.stringify(sess));
+      saveSessionToStorage(sess);
       return;
     }
 
@@ -428,7 +463,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       };
       setCurrentUser(sess);
       setActiveRole('admin');
-      localStorage.setItem(`${STORAGE_KEY}_user_session`, JSON.stringify(sess));
+      saveSessionToStorage(sess);
       return;
     }
 
@@ -458,7 +493,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     if (waliRombel) {
       setSelectedRombelId(waliRombel.id);
     }
-    localStorage.setItem(`${STORAGE_KEY}_user_session`, JSON.stringify(sess));
+    saveSessionToStorage(sess);
   };
 
   const logout = () => {
